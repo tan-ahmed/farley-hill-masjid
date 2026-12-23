@@ -7,7 +7,7 @@ export default {
   // Details from the masjid
   phone: '',        // e.g. '01582 000000'
   email: '',        // e.g. 'info@farleyhillmasjid.com'
-  womensSpace: '',  // e.g. 'Yes, use the side entrance'
+  womensSpace: 'No',
 
   // Donations by bank transfer
   bank: { accountName: '', sortCode: '', accountNumber: '' },
