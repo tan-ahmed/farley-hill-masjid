@@ -55,3 +55,5 @@ It also works on Cloudflare Pages or Netlify: no build command, and the output f
 | `brand/` | Logo files |
 
 Fonts are Kufam and Anek Latin, under the SIL Open Font License (`fonts/`).
+
+`google791dea234ac9b37d.html` proves ownership to Google Search Console. Keep it, or the site loses access there.
