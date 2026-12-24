@@ -45,13 +45,10 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-rad
 .site-header nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Today */
-.hero { display: grid; grid-template: "head board" 1fr "app board" auto / minmax(0, 1fr) minmax(0, 600px); gap: 32px 64px; padding-block: clamp(20px, 3vw, 40px) 28px; color: var(--green); }
-.hero-head { grid-area: head; }
-.hero-head h1 { font-size: clamp(38px, 4.9vw, 62px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.hero { display: grid; grid-template: "head board" / minmax(0, 1fr) minmax(0, 600px); gap: 32px 64px; padding-block: clamp(20px, 3vw, 40px) 28px; color: var(--green); }
+.hero-head { grid-area: head; align-self: center; }
+.hero-head h1 { font-size: clamp(38px, 5.4vw, 70px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
 .hero-head p { margin-top: 16px; font-size: 22px; line-height: 1.35; min-height: 1.35em; }
-.hero-app { grid-area: app; display: grid; gap: 14px; font-size: 20px; line-height: 1.4; }
-.hero-app p { max-width: 24em; }
-.hero-app .buttons { font-size: 18px; }
 .board { grid-area: board; background: #fff; color: var(--ink); --pad: 28px; }
 table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
 .board table { font-family: var(--heading); }
@@ -126,7 +123,7 @@ a.blank { text-decoration: none; }
 .site-footer p { max-width: 24em; }
 
 @media (max-width: 960px) {
-  .hero { grid-template: "head" "board" "app" / minmax(0, 1fr); }
+  .hero { grid-template: "head" "board" / minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
   .site-header { padding-block: 14px; }
@@ -150,7 +147,7 @@ a.blank { text-decoration: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  .site-header nav, .hero-app, .skyline, .app, .visit, .donate, .site-footer { display: none; }
+  .site-header nav, .skyline, .app, .visit, .donate, .site-footer { display: none; }
   .hero { display: block; }
   .top { background: none; }
   .board { margin-block: 16px; border: 1px solid var(--line); break-inside: avoid; }
