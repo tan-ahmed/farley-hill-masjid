@@ -111,8 +111,5 @@ export function buildView(data, now, jummah) {
     month,
     monthTitle: `The rest of ${format(dateOf(now), { month: 'long' })}`,
     nextMonth,
-    checked: data.lastChecked
-      ? new Date(data.lastChecked).toLocaleDateString('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'long', year: 'numeric' })
-      : '',
   };
 }

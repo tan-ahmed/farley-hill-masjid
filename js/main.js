@@ -24,7 +24,6 @@ function render(data) {
     if (node.textContent !== text) node.textContent = text;
   }
   $('sunrise').hidden = !view.sunrise;
-  $('checked').hidden = !view.checked;
 
   $('board').replaceChildren(...view.board.map((p) => {
     const row = el('tr', { className: p.next ? 'next' : '' },
