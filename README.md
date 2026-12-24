@@ -8,7 +8,7 @@ appears without redeploying.
 
 ## Before you share it
 
-Fill in `config.js`: phone, email, women's space and bank details. While `showBlanks` is `true`, missing
+Fill in `config.js`: phone, email and bank details. While `showBlanks` is `true`, missing
 details show as orange labels so the masjid can see what is needed. Set it to `false` to hide any that are
 still blank when you launch.
 

@@ -48,7 +48,7 @@ function render(data) {
 
 /** Contact and bank details from config.js. Blanks are highlighted or hidden, depending on showBlanks. */
 function renderDetails() {
-  const { showBlanks, phone, email, womensSpace, bank } = config;
+  const { showBlanks, phone, email, bank } = config;
   const fill = (id, value, blank, href) => {
     const row = $(id);
     row.hidden = !value && !showBlanks;
@@ -59,8 +59,7 @@ function renderDetails() {
   };
   fill('phone', phone, 'Phone number to fill in', `tel:${phone.replace(/\s/g, '')}`);
   fill('email', email, 'Email to fill in', `mailto:${email}`);
-  fill('womens-space', womensSpace, 'Yes or no, and which entrance');
-  $('contact').hidden = !(showBlanks || phone || email || womensSpace);
+  $('contact').hidden = !(showBlanks || phone || email);
 
   fill('account-name', bank.accountName, 'Account name to fill in');
   fill('sort-code', bank.sortCode, 'Sort code to fill in');
