@@ -109,7 +109,7 @@ export function buildView(data, now, jummah) {
       next: next?.id === id,
     })),
     month,
-    monthTitle: `The rest of ${format(dateOf(now), { month: 'long' })}`,
+    monthTitle: `the rest of ${format(dateOf(now), { month: 'long' })}`,
     nextMonth,
   };
 }

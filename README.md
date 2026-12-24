@@ -51,7 +51,7 @@ It also works on Cloudflare Pages or Netlify: no build command, and the output f
 | `index.html`, `styles.css` | The page |
 | `js/times.js` | Works out the next jama'ah, Fridays and month ends (tested) |
 | `js/main.js` | Puts the times on the page |
-| `img/app.jpg`, `img/tv.jpg` | Screenshots of the app and TV view, to replace when they change |
+| `img/app.webp`, `img/tv.webp` | Screenshots of the app and TV view, to replace when they change |
 | `brand/` | Logo files |
 
 Fonts are Kufam and Anek Latin, under the SIL Open Font License (`fonts/`).

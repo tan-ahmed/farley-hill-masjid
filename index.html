@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Farley Hill Masjid, Luton: prayer times and Jummah</title>
-  <meta name="description" content="Begins and jama’ah times, and three Jummah jama’ahs every Friday, at Farley Hill Masjid, 31–33 The Crossway, Luton LU1 5LY.">
+  <title>Farley Hill Masjid, Luton: Mosque Prayer Times and Jummah</title>
+  <meta name="description" content="Prayer times at Farley Hill Masjid, the mosque on The Crossway in Luton LU1 5LY. See today’s begins and jama’ah times, the monthly timetable and Jummah.">
   <link rel="canonical" href="https://farleyhillmasjid.com/">
   <meta name="theme-color" content="#b4ddd0">
   <meta property="og:title" content="Farley Hill Masjid, Luton">
   <meta property="og:description" content="Begins and jama’ah times, and Jummah every Friday.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Farley Hill Masjid">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://farleyhillmasjid.com/">
   <meta property="og:image" content="https://farleyhillmasjid.com/img/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Farley Hill Masjid, drawn as a building on a hill among rows of houses">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preload" href="fonts/kufam.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,10 +27,42 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Mosque",
-    "name": "Farley Hill Masjid",
-    "url": "https://farleyhillmasjid.com/",
-    "address": { "@type": "PostalAddress", "streetAddress": "31–33 The Crossway", "addressLocality": "Luton", "postalCode": "LU1 5LY", "addressCountry": "GB" }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://farleyhillmasjid.com/#website",
+        "url": "https://farleyhillmasjid.com/",
+        "name": "Farley Hill Masjid",
+        "alternateName": "Farley Hill Mosque",
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://farleyhillmasjid.com/#masjid"
+        }
+      },
+      {
+        "@type": "Mosque",
+        "@id": "https://farleyhillmasjid.com/#masjid",
+        "name": "Farley Hill Masjid",
+        "alternateName": "Farley Hill Mosque",
+        "url": "https://farleyhillmasjid.com/",
+        "logo": "https://farleyhillmasjid.com/brand/farley-hill-masjid-icon.png",
+        "image": "https://farleyhillmasjid.com/img/share.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "31–33 The Crossway",
+          "addressLocality": "Luton",
+          "addressRegion": "Bedfordshire",
+          "postalCode": "LU1 5LY",
+          "addressCountry": "GB"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.871176,
+          "longitude": -0.428981
+        },
+        "hasMap": "https://www.google.com/maps/dir/?api=1&destination=31+The+Crossway+Luton+LU1+5LY"
+      }
+    ]
   }
   </script>
 </head>
@@ -32,10 +71,10 @@
 
   <div class="top">
     <header class="site-header wrap">
-      <a class="logo" href="./">
+      <h1 class="logo"><a href="./">
         <svg viewBox="-6 -5 132 132" width="54" height="54" aria-hidden="true"><path fill="#12392D" d="M24 8H96L112 35H106V92.5Q89 84.2 74 82.6V68.25A28 28 0 0 0 60 44A28 28 0 0 0 46 68.25V82.6Q31 84.2 14 92.5V35H8Z"/><path fill="#12392D" d="M-4 114V104C16 91 36 86.5 60 86.5S104 91 124 104V114Z"/></svg>
         Farley Hill Masjid
-      </a>
+      </a></h1>
       <nav aria-label="Main">
         <a href="#month">Timetable</a>
         <a href="#app">Mobile app</a>
@@ -46,7 +85,7 @@
     <main id="main">
       <div class="hero wrap">
         <div class="hero-head">
-          <h1 data-text="heading">Prayer times at Farley Hill Masjid</h1>
+          <h2 data-text="heading">Prayer times today</h2>
           <p data-text="sub"></p>
         </div>
 
@@ -69,8 +108,8 @@
           </table>
           <p class="sunrise" id="sunrise">Sunrise <span data-text="sunrise"></span></p>
           <div class="jummah">
-            <h2>Jummah, every Friday</h2>
-            <ul id="jummah-times"></ul>
+            <h3>Jummah, every Friday</h3>
+            <ul id="jummah-times"><li>12:30</li><li>13:15</li><li>13:45</li></ul>
           </div>
         </section>
       </div>
@@ -83,7 +122,7 @@
 
   <section class="month wrap" id="month" hidden>
     <div class="month-head">
-      <h2 data-text="monthTitle">This month</h2>
+      <h2>Prayer timetable for <span data-text="monthTitle">this month</span></h2>
       <p>On Fridays, the Zuhr column shows the Jummah jama’ahs. <span data-text="nextMonth">Next month</span> appears here as soon as it is published.</p>
     </div>
     <table>
@@ -110,13 +149,13 @@
             <a class="button" href="https://apps.apple.com/gb/app/luton-prayer-times/id6754777856">App Store</a>
             <a class="button" href="https://play.google.com/store/apps/details?id=com.tannerahmed.lutonprayertimes&amp;hl=en_GB">Google Play</a>
           </div>
-        <div class="screen"><div class="phone"><img src="img/app.jpg" width="600" height="1200" loading="lazy" alt="The Luton Prayer Times app showing begins and jama’ah times for Farley Hill Masjid"></div></div>
+        <div class="screen"><div class="phone"><img src="img/app.webp" width="600" height="1200" loading="lazy" alt="The Luton Prayer Times app showing begins and jama’ah times for Farley Hill Masjid"></div></div>
       </article>
       <article>
         <h2>On the big screen</h2>
         <p class="lead">Open the TV view in your TV’s web browser and leave it on. It shows the clock, the next jama’ah and today’s times, at home or in the prayer hall.</p>
         <a class="button" href="https://app.lutonprayertimes.com/tv?mosque=farley-hill-masjid">Open the TV view</a>
-        <div class="screen"><div class="tv"><img src="img/tv.jpg" width="1100" height="518" loading="lazy" alt="The Luton Prayer Times TV view showing the clock and prayer times for Farley Hill Masjid"></div></div>
+        <div class="screen"><div class="tv"><img src="img/tv.webp" width="1100" height="518" loading="lazy" alt="The Luton Prayer Times TV view showing the clock and prayer times for Farley Hill Masjid"></div></div>
       </article>
     </div>
   </section>
@@ -127,9 +166,9 @@
     </div>
     <div class="visit-text">
       <h2>Look for the white doors on The Crossway</h2>
-      <p class="lead">There is no dome or minaret. We are the small brick building with the pitched roof. Shoes come off inside the door, and anyone can show you where to go.</p>
+      <p class="lead">There is no dome or minaret. Our mosque is the small brick building with the pitched roof. Shoes come off inside the door, and anyone can show you where to go.</p>
       <address><strong>31–33 The Crossway</strong><br>Farley Hill, Luton LU1 5LY</address>
-      <dl class="facts" id="contact" hidden>
+      <dl class="facts" id="contact" data-nosnippet hidden>
         <div id="phone" hidden><dt>Phone</dt><dd><a data-value></a></dd></div>
         <div id="email" hidden><dt>Email</dt><dd><a data-value></a></dd></div>
       </dl>
@@ -142,7 +181,7 @@
       <h2>Help keep the doors open</h2>
       <p class="lead">Your donations help run and look after the masjid. You can give by bank transfer.</p>
     </div>
-    <dl>
+    <dl data-nosnippet>
       <div id="account-name"><dt>Account name</dt><dd><span data-value></span></dd></div>
       <div id="sort-code"><dt>Sort code</dt><dd><span data-value></span></dd></div>
       <div id="account-number"><dt>Account number</dt><dd><span data-value></span></dd></div>
